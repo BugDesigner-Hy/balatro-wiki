@@ -1,6 +1,11 @@
 # 小丑牌 Wiki（Balatro Chinese Wiki）
 
-中文为主的 Balatro 图鉴站：完整卡牌数据、社区 wiki 原画外链，以及通关技巧。
+中文为主的 Balatro 图鉴站：完整卡牌数据、本地镜像原画，以及通关技巧。
+
+- 仓库：https://github.com/BugDesigner-Hy/balatro-wiki
+- 在线：https://bugdesigner-hy.github.io/balatro-wiki/
+
+推送到 `main` 会自动通过 GitHub Actions 构建并部署到 Pages。
 
 ## 本地启动
 
