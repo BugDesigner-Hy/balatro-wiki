@@ -1,0 +1,54 @@
+[
+  {
+    "id": "gold_seal",
+    "slug": "gold-seal",
+    "nameZh": "金色蜡封",
+    "nameEn": "Gold Seal",
+    "effectZh": "这张牌被打出并计分时获得$3",
+    "effectEn": "Earn $3 when this card is played and scores",
+    "unlockZh": "初始可用",
+    "image": "Gold Seal.png",
+    "category": "seals",
+    "type": "seal",
+    "order": 1
+  },
+  {
+    "id": "red_seal",
+    "slug": "red-seal",
+    "nameZh": "红色蜡封",
+    "nameEn": "Red Seal",
+    "effectZh": "重新触发此卡牌1次",
+    "effectEn": "Retrigger this card 1 time",
+    "unlockZh": "初始可用",
+    "image": "Red Seal.png",
+    "category": "seals",
+    "type": "seal",
+    "order": 2
+  },
+  {
+    "id": "blue_seal",
+    "slug": "blue-seal",
+    "nameZh": "蓝色蜡封",
+    "nameEn": "Blue Seal",
+    "effectZh": "如果在回合结束时这张牌还留在手牌中会生成最后一手牌型的星球牌（必须有空位）",
+    "effectEn": "Creates the Planet card for final played poker hand of round if held in hand (Must have room)",
+    "unlockZh": "初始可用",
+    "image": "Blue Seal.png",
+    "category": "seals",
+    "type": "seal",
+    "order": 3
+  },
+  {
+    "id": "purple_seal",
+    "slug": "purple-seal",
+    "nameZh": "紫色蜡封",
+    "nameEn": "Purple Seal",
+    "effectZh": "被弃掉时生成一张塔罗牌（必须有空位）",
+    "effectEn": "Creates a Tarot card when discarded (Must have room)",
+    "unlockZh": "初始可用",
+    "image": "Purple Seal.png",
+    "category": "seals",
+    "type": "seal",
+    "order": 4
+  }
+]

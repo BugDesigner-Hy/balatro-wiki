@@ -1,0 +1,67 @@
+[
+  {
+    "id": "e_base",
+    "slug": "base",
+    "nameZh": "基础",
+    "nameEn": "Base",
+    "effectZh": "无额外效果",
+    "effectEn": "No extra effects",
+    "unlockZh": "初始可用",
+    "image": "Base.png",
+    "category": "editions",
+    "type": "edition",
+    "order": 1
+  },
+  {
+    "id": "e_foil",
+    "slug": "foil",
+    "nameZh": "闪箔",
+    "nameEn": "Foil",
+    "effectZh": "+50筹码",
+    "effectEn": "+50 chips",
+    "unlockZh": "初始可用",
+    "image": "Foil.png",
+    "category": "editions",
+    "type": "edition",
+    "order": 2
+  },
+  {
+    "id": "e_holo",
+    "slug": "holographic",
+    "nameZh": "镭射",
+    "nameEn": "Holographic",
+    "effectZh": "+10倍率",
+    "effectEn": "+10 Mult",
+    "unlockZh": "初始可用",
+    "image": "Holographic.png",
+    "category": "editions",
+    "type": "edition",
+    "order": 3
+  },
+  {
+    "id": "e_polychrome",
+    "slug": "polychrome",
+    "nameZh": "多彩",
+    "nameEn": "Polychrome",
+    "effectZh": "X1.5倍率",
+    "effectEn": "X1.5 Mult",
+    "unlockZh": "初始可用",
+    "image": "Polychrome.png",
+    "category": "editions",
+    "type": "edition",
+    "order": 4
+  },
+  {
+    "id": "e_negative",
+    "slug": "negative",
+    "nameZh": "负片",
+    "nameEn": "Negative",
+    "effectZh": "+1个小丑牌槽位",
+    "effectEn": "+1 Joker slot",
+    "unlockZh": "初始可用",
+    "image": "Negative.png",
+    "category": "editions",
+    "type": "edition",
+    "order": 5
+  }
+]
